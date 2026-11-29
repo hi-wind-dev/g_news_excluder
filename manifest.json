@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "G!News Excluder",
+  "name": "G News Excluder",
   "description": "__MSG_appDesc__",
   "default_locale": "ja",
   "version": "0.1.0",
@@ -10,7 +10,10 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "g-news-excluder@local"
+      "id": "g-news-excluder@local",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     },
     "gecko_android": {}
   },
