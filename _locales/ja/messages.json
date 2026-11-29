@@ -1,0 +1,35 @@
+{
+  "appDesc": {
+    "message": "Google ニュースから指定ワードがタイトルまたは媒体名に含まれる記事を除外する拡張機能です。"
+  },
+  "popupDesc": {
+    "message": "Google ニュースから除外するワード"
+  },
+  "popupDescSmall": {
+    "message": "（改行区切りで複数指定）"
+  },
+  "updateBtn": {
+    "message": "更新"
+  },
+  "applied": {
+    "message": "保存しました（このタブで $1 件を非表示）",
+    "placeholders": {
+      "count": {"content": "$1"}
+    }
+  },
+  "savedOnly": {
+    "message": "保存しました"
+  },
+  "reloadNeeded": {
+    "message": "保存しました。反映されない場合はページを再読み込みしてください"
+  },
+  "infoHeading": {
+    "message": "Information"
+  },
+  "info1": {
+    "message": "初期バージョン公開しました"
+  },
+  "info2": {
+    "message": "Y!News Excluderと同等の機能を提供します"
+  }
+}

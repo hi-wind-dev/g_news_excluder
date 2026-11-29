@@ -1,0 +1,35 @@
+{
+  "appDesc": {
+    "message": "Hides Google News articles whose titles or source names contain specified words."
+  },
+  "popupDesc": {
+    "message": "Words to exclude from Google News"
+  },
+  "popupDescSmall": {
+    "message": " (one per line)"
+  },
+  "updateBtn": {
+    "message": "Update"
+  },
+  "applied": {
+    "message": "Saved ($1 articles hidden in this tab)",
+    "placeholders": {
+      "count": {"content": "$1"}
+    }
+  },
+  "savedOnly": {
+    "message": "Saved"
+  },
+  "reloadNeeded": {
+    "message": "Saved. Reload the page if it is not applied."
+  },
+  "infoHeading": {
+    "message": "Information"
+  },
+  "info1": {
+    "message": "Initial version released."
+  },
+  "info2": {
+    "message": "Provides functionality equivalent to Y!News Excluder."
+  }
+}

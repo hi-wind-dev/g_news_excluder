@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<style>
+		body {
+			color: #333;
+			font-family: sans-serif;
+		}
+
+		.wrapper {
+			padding: 10px 10px 20px;
+		}
+
+		h1 {
+			font-size: 14px;
+			font-weight: normal;
+			margin: 0;
+		}
+
+		h1 small {
+			font-size: 90%;
+			display: inline-block;
+		}
+
+		textarea {
+			color: inherit;
+			font: inherit;
+			font-size: 16px;
+			margin: .5em 0;
+			padding: 10px;
+			border: 1px solid #bbb;
+			border-radius: 3px;
+			box-sizing: border-box;
+			width: 100%;
+			min-width: 320px;
+			height: 220px;
+			resize: vertical;
+		}
+
+		button {
+			border: none;
+			cursor: pointer;
+			font: inherit;
+			font-weight: bold;
+			font-size: 16px;
+			color: #fff;
+			background: #1a73e8;
+			border-radius: 3px;
+			display: block;
+			padding: 12px;
+			width: 100%;
+		}
+
+		.status {
+			font-size: 12px;
+			color: #666;
+			margin: 8px 0 0;
+			min-height: 1.2em;
+		}
+
+		/* 上の余白は #status の行（空でも高さを確保している）と合わせて取る */
+		.info {
+			border-top: 1px solid #ccc;
+			padding: 15px 0 0;
+			margin: 4px 0 0;
+		}
+
+		.info h2 {
+			margin: 0;
+			font-size: 12px;
+			color: #999;
+		}
+
+		.info ul {
+			margin: 5px 0 0;
+			padding: 0 0 0 1.4em;
+			font-size: 11px;
+			color: #666;
+			display: flex;
+			flex-direction: column;
+			gap: 2px;
+			width: 320px;
+		}
+
+		/* li に overflow を付けると行頭の記号が消えるため、中の要素で省略する */
+		.info li > a,
+		.info li > span {
+			color: inherit;
+			display: block;
+			white-space: nowrap;
+			text-overflow: ellipsis;
+			overflow: hidden;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="wrapper">
+		<h1>
+			<span data-lang-name="popupDesc"><small data-lang-name="popupDescSmall"></small></span>
+		</h1>
+		<textarea id="textArea"></textarea>
+		<button id="save" data-lang-name="updateBtn"></button>
+		<p id="status" class="status"></p>
+		<div class="info">
+			<h2 data-lang-name="infoHeading"></h2>
+			<!-- 項目の文言は _locales に書く。data-href を付けた項目はリンクになる -->
+			<ul>
+				<li data-lang-name="info1" data-href="https://github.com/hi-wind-dev/g_news_excluder/"></li>
+				<li data-lang-name="info2"></li>
+			</ul>
+		</div>
+	</div>
+	<script src="filter_state.js"></script>
+	<script src="popup.js" defer></script>
+</body>
+
+</html>
